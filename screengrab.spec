@@ -23,6 +23,7 @@ BuildRequires:	cmake(VulkanHeaders)
 BuildRequires:	cmake(LayerShellQt)
 BuildRequires:	cmake(lxqt2-build-tools)
 BuildRequires:	pkgconfig(libpng)
+BuildRequires:	pkgconfig(glib-2.0)
 
 %patchlist
 
