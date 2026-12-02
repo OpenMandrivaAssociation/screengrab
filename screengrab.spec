@@ -4,10 +4,10 @@
 Summary:	Screen grabber
 Name:		screengrab
 Version:	3.2.0
-Release:	3
+Release:	4
 Group:		Graphical desktop/Other
 License:	GPLv2
-URL:		https://screengrab.doomer.org/
+URL:		https://lxqt-project.org/
 Source0:	https://github.com/lxqt/screengrab/releases/download/%{version}/screengrab-%{version}.tar.xz
 Source100:	%{name}.rpmlintrc
 BuildSystem:	cmake
