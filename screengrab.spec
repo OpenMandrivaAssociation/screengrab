@@ -3,8 +3,8 @@
 
 Summary:	Screen grabber
 Name:		screengrab
-Version:	3.2.0
-Release:	4
+Version:	3.3.0
+Release:	1
 Group:		Graphical desktop/Other
 License:	GPLv2
 URL:		https://lxqt-project.org/
